@@ -1,0 +1,26 @@
+{
+  "name": "prop-firm-tracker",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A dashboard for prop-firm traders (FTMO, TopOne, MyForexFunds, etc.) to log trades, track drawdown, and monitor progress toward the profit target — with the real evaluation rules baked in.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  },
+  "dependencies": {
+    "next": "15.0.3",
+    "react": "19.0.0",
+    "react-dom": "19.0.0",
+    "recharts": "^2.13.0",
+    "lucide-react": "^0.454.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.0",
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.0.0",
+    "tailwindcss": "^3.4.0",
+    "autoprefixer": "^10.4.0",
+    "postcss": "^8.4.0"
+  }
+}
